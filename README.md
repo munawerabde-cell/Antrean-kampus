@@ -9,7 +9,7 @@ Aplikasi web sederhana untuk mengelola antrean layanan kampus. Pada tahap ini, p
 | Nama | NIM | Akun GitHub | Peran |
 | :--- | :--- | :--- | :--- |
 | Ahmad Munawir Abdi | 240131004 | @munawerabde-cell | Ketua Tim |
-| Rahmad Hidayat | - | @reihan-r | Anggota |
+| Rahmad Hidayat | 240131097 | @reihan-r | Anggota |
 | Pitda | - | - | Anggota |
 | Inayatul Aulia | - | - | Anggota |
 
