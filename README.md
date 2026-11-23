@@ -10,7 +10,6 @@ Aplikasi web sederhana untuk mengelola antrean layanan kampus. Pada tahap ini, p
 | :--- | :--- | :--- | :--- |
 | Ahmad Munawir Abdi | 240131004 | @munawerabde-cell | Ketua Tim |
 | Rahmad Hidayat | 240131097 | @reihan-r | Anggota |
-<<<<<<< HEAD
 | Pitda | 240131096 | @pitdaaj-lab | Anggota |
 | Inayatul Aulia | 240131041 | @inayatulaulia1100-21 | Anggota |
 
