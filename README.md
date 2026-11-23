@@ -2,7 +2,7 @@
 
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi.
 
-## Apa ini
+## Apa ini?
 Aplikasi web sederhana untuk mengelola antrean layanan kampus. Pada tahap ini, proyek baru berupa kerangka awal aplikasi.
 
 ## Anggota Tim
