@@ -1,6 +1,6 @@
 # Layanan Antrean Kampus
 
-Status: kerangka awal
+Status: profil anggota lengkap, diperbarui pitda
 
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi.
 
