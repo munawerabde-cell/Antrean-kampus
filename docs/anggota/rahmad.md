@@ -1,6 +1,6 @@
 # Profil Rahmad
-Nama: Rahmad
-Peran: Anggota
-Hal yang ingin dipelajari: Git branching dan kolaborasi DevOps.
 
-Strategi percabangan tim kami adalah GitHub Flow.
+- Nama: Rahmad Hidayat
+- Peran: Anggota
+- NIM: 240131097
+- Tugas: Bertanggung jawab mendokumentasikan profil anggota serta berkolaborasi melakukan code review dan penyelesaian konflik di repositori tim.
