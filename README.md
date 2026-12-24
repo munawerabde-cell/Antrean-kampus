@@ -1,6 +1,6 @@
 # Layanan Antrean Kampus
 
-Status: profil anggota lengkap, diperbarui inayatul
+Status: profil anggota lengkap dan sudah direview
 
 Proyek mata kuliah TI3510 Dasar-Dasar DevOps dan Otomasi.
 
